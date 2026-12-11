@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — Fan Nation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/checkout.css">
+</head>
+<body>
+
+<header class="co-head">
+  <a href="index.html" class="co-back" aria-label="Back to store">
+    <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="m14 6-6 6 6 6"/></svg>
+  </a>
+  <a href="index.html" class="co-brand"><img src="images/logo.png" alt="Fan Nation"></a>
+  <div class="co-secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/></svg> Secure</div>
+</header>
+
+<main class="co-wrap">
+
+  <!-- order summary -->
+  <section class="co-summary" id="summary">
+    <h2 class="co-h">Your Order</h2>
+    <div class="line">
+      <div class="thumb"><img id="sumImg" src="images/hero.jpg" alt="Fan Nation NFL Mask"></div>
+      <div class="info">
+        <div class="nm" id="sumTitle">Fan Nation NFL Mask</div>
+        <div class="meta" id="sumMeta">Dallas Cowboys · Adult</div>
+        <div class="qty" id="sumQty">Qty: 1</div>
+      </div>
+      <div class="amt" id="sumAmt">$79.99</div>
+    </div>
+    <div class="row"><span>Subtotal</span><span id="sumSub">$79.99</span></div>
+    <div class="row"><span>Shipping</span><span class="free">FREE</span></div>
+    <div class="row total"><span>Total</span><span id="sumTotal">$79.99</span></div>
+    <div class="co-badges">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h13v8H3zM16 10h4l1 3v2h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg> Free worldwide shipping</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 12l4-4M3 12l4 4"/></svg> 30-day returns</span>
+    </div>
+  </section>
+
+  <!-- form -->
+  <section class="co-form">
+    <h2 class="co-h">Contact</h2>
+    <input id="email" type="email" placeholder="Email address" autocomplete="email">
+    <div class="two">
+      <input id="first" type="text" placeholder="First name" autocomplete="given-name">
+      <input id="last" type="text" placeholder="Last name" autocomplete="family-name">
+    </div>
+
+    <h2 class="co-h">Shipping Address</h2>
+    <input id="address" type="text" placeholder="Street address" autocomplete="address-line1">
+    <div class="two">
+      <input id="city" type="text" placeholder="City" autocomplete="address-level2">
+      <input id="state" type="text" placeholder="State / Province" autocomplete="address-level1">
+    </div>
+    <div class="two">
+      <input id="zip" type="text" placeholder="ZIP / Postal code" autocomplete="postal-code">
+      <select id="country" autocomplete="country">
+        <option value="US" selected>United States</option>
+        <option value="CA">Canada</option>
+        <option value="GB">United Kingdom</option>
+        <option value="AU">Australia</option>
+        <option value="DE">Germany</option>
+        <option value="FR">France</option>
+        <option value="NL">Netherlands</option>
+        <option value="IE">Ireland</option>
+      </select>
+    </div>
+
+    <h2 class="co-h">Payment</h2>
+    <div class="pay-cards">
+      <span>VISA</span><span>MASTERCARD</span><span>AMEX</span><span>DISCOVER</span>
+    </div>
+    <div id="card" class="card-field"></div>
+    <div id="coMsg" class="co-msg" hidden></div>
+
+    <button id="payBtn" class="pay-btn">Pay <span id="payAmt">$79.99</span></button>
+    <p class="co-fine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/></svg> Encrypted &amp; secure. Your card details never touch our servers.</p>
+  </section>
+
+</main>
+
+<script src="assets/checkout.js"></script>
+</body>
+</html>

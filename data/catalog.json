@@ -1,0 +1,14 @@
+{
+  "brand": "Fan Nation",
+  "currency": "USD",
+  "support_email": "support@fannation.store",
+  "product": {
+    "title": "Fan Nation NFL Mask",
+    "image": "images/hero.jpg"
+  },
+  "bundles": {
+    "1": { "label": "Fan Nation NFL Mask — 1-Pack", "qty": 1, "price_cents": 7999 },
+    "2": { "label": "Fan Nation NFL Mask — 2-Pack", "qty": 2, "price_cents": 14398, "compare_cents": 15998 },
+    "3": { "label": "Fan Nation NFL Mask — 3-Pack", "qty": 3, "price_cents": 20397, "compare_cents": 23997 }
+  }
+}

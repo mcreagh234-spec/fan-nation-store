@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fan Nation Game Day Mask — Wear Your Team Loud</title>
+<meta name="description" content="Bold faceted game-day masks with long rope dreadlocks in your team's colors. Adult & kid sizes. Free worldwide shipping.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070f20; --bg2:#0b1830; --panel:#0e1d38; --panel2:#122240;
+  --panel-soft:#10213f; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
+  --ink:#eaf0fb; --muted:#9bb0ce; --muted2:#7e94b4;
+  --red:#ff2b3a; --red-d:#d81322; --red-ink:#ff5560;
+  --silver:#c7ced8; --gold:#f5b942;
+  --team:#aeb7c2;
+  --wrap:1180px; --r:18px;
+  --disp:'Anton','Arial Narrow',system-ui,sans-serif;
+  --body:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.55;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background-image:
+    radial-gradient(1100px 620px at 78% -8%, rgba(255,43,58,.20), transparent 60%),
+    radial-gradient(900px 560px at 8% 4%, rgba(90,130,200,.16), transparent 62%),
+    radial-gradient(1200px 900px at 50% 120%, rgba(245,185,66,.08), transparent 60%),
+    linear-gradient(180deg,#070f20 0%,#081326 40%,#070f20 100%);
+  background-attachment:fixed;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.disp{font-family:var(--disp);font-weight:400;letter-spacing:.5px;line-height:.98;text-transform:uppercase}
+.accent{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;
+  font-family:var(--body);font-weight:800;font-size:1.06rem;letter-spacing:.3px;border-radius:999px;padding:17px 30px;transition:.18s;color:#fff}
+.btn-red{background:linear-gradient(180deg,var(--red),var(--red-d));box-shadow:0 12px 30px rgba(255,43,58,.34),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn-red:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(255,43,58,.46),inset 0 1px 0 rgba(255,255,255,.3)}
+.btn-ghost{background:rgba(255,255,255,.06);border:1px solid var(--line2);color:var(--ink);font-weight:700}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.74rem;color:var(--red-ink)}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--red);border-radius:2px}
+
+/* announcement */
+.annc{background:linear-gradient(90deg,var(--red-d),var(--red));color:#fff;font-weight:700;font-size:.82rem;overflow:hidden;white-space:nowrap;position:relative}
+.annc .track{display:inline-flex;gap:46px;padding:9px 0;animation:marq 24s linear infinite}
+.annc .track span{display:inline-flex;align-items:center;gap:10px;letter-spacing:.04em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* header */
+header{position:sticky;top:0;z-index:60;background:rgba(7,15,32,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px}
+.nav-left{justify-self:start;display:flex;align-items:center}
+.burger{display:grid;place-items:center;background:none;border:0;color:#fff;cursor:pointer}
+.brand{justify-self:center;display:flex;align-items:center}
+.brand img{height:56px;width:56px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.12)}
+.navcta{justify-self:end;display:flex;align-items:center;gap:14px}
+.icon-btn{background:none;border:0;color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.mob-panel{display:none}
+
+/* product gallery — full-bleed, swipeable */
+.pdp{padding-bottom:18px}
+.gal{position:relative;width:100%;overflow:hidden;background:radial-gradient(72% 72% at 50% 42%,#fff 0%,#eef1f6 52%,#cdd6e4 100%)}
+.gal-slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.gal-slides::-webkit-scrollbar{display:none}
+.gslide{flex:0 0 100%;scroll-snap-align:center;height:clamp(380px,100vw,600px);display:grid;place-items:center}
+.gslide img{width:100%;height:100%;object-fit:contain;padding:14px;filter:drop-shadow(0 18px 24px rgba(10,20,45,.3))}
+.gal-badge{position:absolute;z-index:3;top:16px;left:16px;display:flex;align-items:center;gap:8px;
+  background:rgba(7,15,32,.9);border:1px solid var(--line2);color:#fff;padding:8px 14px;border-radius:999px;font-weight:800;font-size:.78rem;letter-spacing:.04em}
+.gal-badge i{width:9px;height:9px;border-radius:50%;background:var(--team);box-shadow:0 0 12px var(--team)}
+.gal-rate{position:absolute;z-index:3;top:16px;right:16px;background:rgba(7,15,32,.9);border:1px solid var(--line2);
+  padding:8px 13px;border-radius:999px;font-weight:700;font-size:.8rem;display:flex;gap:8px;align-items:center}
+.gal-rate .s{color:var(--gold);letter-spacing:1px}
+.gal-nav{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:rgba(7,15,32,.72);color:#fff;font-size:1.7rem;line-height:1;display:grid;place-items:center;transition:.15s;padding-bottom:3px}
+.gal-nav:hover{background:var(--red)}
+.gal-nav.prev{left:12px}.gal-nav.next{right:12px}
+.gal-count{position:absolute;z-index:3;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(7,15,32,.82);color:#fff;border:1px solid var(--line2);padding:5px 13px;border-radius:999px;font-weight:700;font-size:.78rem;letter-spacing:.03em}
+.buy{max-width:600px;margin:26px auto 0}
+@media(min-width:921px){.gal{max-width:980px;margin:0 auto;border-radius:0 0 26px 26px}}
+
+/* buy box */
+.buy h1{font-size:clamp(2.5rem,6vw,3.7rem);margin:12px 0 6px}
+.rating-row{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.92rem;font-weight:600;margin-bottom:14px}
+.rating-row .s{color:var(--gold);letter-spacing:2px;font-size:1.05rem}
+.price-row{display:flex;align-items:baseline;gap:12px;margin:4px 0 2px}
+.price{font-family:var(--disp);font-size:2.6rem;color:#fff}
+.compare{color:var(--muted2);text-decoration:line-through;font-size:1.2rem;font-weight:700}
+.save-chip{background:rgba(255,43,58,.16);color:var(--red-ink);border:1px solid rgba(255,43,58,.4);font-weight:800;font-size:.76rem;padding:4px 10px;border-radius:999px;letter-spacing:.04em}
+.ship-line{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+.feat{list-style:none;display:grid;gap:11px;margin:18px 0 22px}
+.feat li{display:flex;align-items:center;gap:12px;font-weight:500;color:#dbe6f6}
+.feat .ic{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.feat svg{width:18px;height:18px;stroke:var(--red);fill:none;stroke-width:2}
+
+.opt-label{font-weight:800;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px;display:block}
+.select{position:relative}
+.select select{width:100%;appearance:none;background:var(--panel);border:1px solid var(--line2);color:#fff;font-family:var(--body);
+  font-size:1.05rem;font-weight:600;padding:15px 44px 15px 16px;border-radius:14px;cursor:pointer}
+.select::after{content:"";position:absolute;right:18px;top:50%;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.sizes{display:flex;gap:10px}
+.size{flex:1;background:var(--panel);border:1px solid var(--line2);color:var(--muted);font-weight:800;font-size:1rem;padding:14px;border-radius:14px;cursor:pointer;transition:.15s}
+.size.on{background:linear-gradient(180deg,var(--red),var(--red-d));color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(255,43,58,.3)}
+
+.bundle-head{display:flex;align-items:center;gap:12px;margin:24px 0 12px}
+.bundle-head .ln{flex:1;height:1px;background:var(--line2)}
+.bundle-head b{font-family:var(--disp);font-size:1.15rem;letter-spacing:.5px}
+.bundles{display:grid;gap:12px}
+.bundle{position:relative;display:flex;align-items:center;gap:14px;background:var(--panel);border:1.5px solid var(--line2);border-radius:16px;padding:18px 18px;cursor:pointer;transition:.16s}
+.bundle:hover{border-color:rgba(255,255,255,.28)}
+.bundle.on{border-color:var(--red);background:linear-gradient(180deg,rgba(255,43,58,.1),rgba(255,43,58,.03));box-shadow:0 10px 26px rgba(255,43,58,.14)}
+.radio{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--muted2);display:grid;place-items:center}
+.bundle.on .radio{border-color:var(--red)}
+.bundle.on .radio::after{content:"";width:11px;height:11px;border-radius:50%;background:var(--red)}
+.bundle .bt{font-weight:800;font-size:1.12rem}
+.bundle .bs{font-size:.85rem;color:var(--muted)}
+.bundle .right{margin-left:auto;text-align:right}
+.bundle .bp{font-weight:900;font-size:1.22rem;color:#fff}
+.bundle .bc{font-size:.85rem;color:var(--muted2);text-decoration:line-through}
+.bundle .tag{position:absolute;top:-11px;right:14px;background:var(--red);color:#fff;font-weight:800;font-size:.68rem;letter-spacing:.06em;padding:4px 10px;border-radius:7px;transform:rotate(2deg);box-shadow:0 6px 14px rgba(255,43,58,.4)}
+.bundle .best{position:absolute;top:-11px;left:14px;background:var(--gold);color:#241a00;font-weight:900;font-size:.68rem;letter-spacing:.06em;padding:4px 10px;border-radius:7px}
+
+.addcart{width:100%;margin-top:20px;font-size:1.18rem;padding:19px}
+.pays{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px;opacity:.9}
+.pays span{background:#fff;color:#111;border-radius:6px;font-weight:800;font-size:.72rem;padding:5px 9px;letter-spacing:.02em}
+.guar{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:18px;color:var(--muted);font-size:.82rem;font-weight:600}
+.guar span{display:inline-flex;align-items:center;gap:7px}
+.guar svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2}
+
+/* trust strip */
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:46px;background:rgba(255,255,255,.02)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:26px 0}
+.trust-item{display:flex;align-items:center;gap:12px;justify-content:center;text-align:left}
+.trust-item svg{width:26px;height:26px;stroke:var(--red);fill:none;stroke-width:1.8;flex:none}
+.trust-item b{display:block;font-size:.95rem}
+.trust-item small{color:var(--muted);font-size:.8rem}
+
+/* sections */
+section.band{padding:72px 0}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 42px}
+.sec-head h2{font-size:clamp(2rem,5vw,3rem);margin:12px 0 10px}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.split img{border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.5);width:100%}
+.split h2{font-size:clamp(2rem,4.6vw,2.9rem);margin:14px 0 14px}
+.split p{color:var(--muted);font-size:1.06rem;margin-bottom:14px}
+.split.rev{direction:rtl}.split.rev>*{direction:ltr}
+
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:linear-gradient(180deg,var(--panel),var(--bg2));border:1px solid var(--line);border-radius:20px;padding:30px 24px;text-align:center;transition:.18s}
+.card:hover{transform:translateY(-4px);border-color:var(--line2);box-shadow:0 20px 44px rgba(0,0,0,.4)}
+.card .ic{width:62px;height:62px;border-radius:16px;margin:0 auto 18px;display:grid;place-items:center;background:rgba(255,43,58,.12);border:1px solid rgba(255,43,58,.3)}
+.card .ic svg{width:28px;height:28px;stroke:var(--red);fill:none;stroke-width:1.8}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.96rem}
+
+/* lifestyle band */
+.showcase{position:relative;border-radius:26px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end}
+.showcase img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.showcase .ov{position:relative;z-index:2;padding:46px;background:linear-gradient(0deg,rgba(7,15,32,.92),rgba(7,15,32,.1) 70%,transparent);width:100%}
+.showcase h2{font-size:clamp(1.9rem,4.5vw,2.8rem);max-width:640px}
+.showcase p{color:#d7e2f3;max-width:560px;margin-top:10px;font-size:1.05rem}
+
+/* comparison */
+.compare-tbl{max-width:720px;margin:0 auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.ctr{display:grid;grid-template-columns:1fr 110px 110px;align-items:center;border-bottom:1px solid var(--line)}
+.ctr:last-child{border-bottom:0}
+.ctr.head{background:rgba(255,255,255,.03);font-weight:800}
+.ctr .lab{padding:18px 20px;font-weight:700;font-size:1rem}
+.ctr .c{padding:18px 10px;text-align:center;font-weight:800}
+.ctr.head .c.ff{color:var(--red-ink)}.ctr.head .c.ot{color:var(--muted)}
+.ctr .c svg{width:22px;height:22px;stroke-width:2.4;fill:none}
+.ctr .c.ff svg{stroke:#38d98a}.ctr .c.ot svg{stroke:#ff5a6a}
+
+/* reviews */
+.rev-pill{display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--gold);border-radius:999px;padding:9px 20px;font-weight:700;margin-bottom:14px}
+.rev-pill .s{color:var(--gold);letter-spacing:1px}
+.rev-track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(320px,1fr);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 10px;scrollbar-width:none}
+.rev-track::-webkit-scrollbar{display:none}
+.rev-card{scroll-snap-align:center;background:linear-gradient(180deg,var(--panel),var(--bg2));border:1px solid var(--line);border-radius:18px;padding:26px 24px;text-align:left}
+.rev-card .s{color:var(--gold);letter-spacing:2px;font-size:1.1rem}
+.rev-card .who{display:inline-flex;align-items:center;gap:8px;margin:12px 0 10px;font-weight:800}
+.rev-card .vb{display:inline-flex;align-items:center;gap:4px;color:#38d98a;font-size:.8rem;font-weight:700}
+.rev-card .vb svg{width:15px;height:15px;fill:currentColor}
+.rev-card .rt{font-weight:800;margin-bottom:6px}
+.rev-card .rx{color:var(--muted);font-size:.97rem}
+
+/* faq */
+.faq{max-width:760px;margin:0 auto;display:grid;gap:12px}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.q button{width:100%;display:flex;align-items:center;gap:14px;background:none;border:0;color:#fff;cursor:pointer;
+  font-family:var(--body);font-weight:700;font-size:1.05rem;text-align:left;padding:20px 20px}
+.q button .mk{margin-left:auto;transition:.2s;color:var(--red);font-size:1.4rem;line-height:1}
+.q.open button .mk{transform:rotate(45deg)}
+.q .a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--muted)}
+.q .a p{padding:0 20px 20px;font-size:.98rem}
+
+/* final cta */
+.finalcta{position:relative;border-radius:26px;overflow:hidden;text-align:center;padding:66px 24px;
+  background:radial-gradient(120% 120% at 50% 0%,rgba(255,43,58,.28),transparent 60%),linear-gradient(180deg,var(--panel),var(--bg2));border:1px solid var(--line2)}
+.finalcta h2{font-size:clamp(2.2rem,5.5vw,3.4rem);margin-bottom:12px}
+.finalcta p{color:var(--muted);max-width:560px;margin:0 auto 26px;font-size:1.08rem}
+
+/* newsletter */
+.news{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:40px}
+.news h3{font-size:1.7rem;margin-bottom:8px}
+.news p{color:var(--muted)}
+.news form{display:flex;gap:10px}
+.news input{flex:1;background:var(--bg);border:1px solid var(--line2);color:#fff;padding:15px 16px;border-radius:12px;font-size:1rem;font-family:var(--body)}
+
+/* footer */
+footer{border-top:1px solid var(--line);margin-top:70px;padding:48px 0 120px;color:var(--muted)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+.foot-grid h4{color:#fff;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+.foot-grid a{display:block;color:var(--muted);padding:5px 0}
+.foot-grid a:hover{color:#fff}
+.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.foot-brand img{height:52px;width:52px;border-radius:50%}
+.foot-bottom{border-top:1px solid var(--line);margin-top:34px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.85rem}
+
+/* sticky mobile buy bar */
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(7,15,32,.95);backdrop-filter:blur(12px);
+  border-top:1px solid var(--line2);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:none;align-items:center;gap:12px}
+.sbar .sp b{font-family:var(--disp);font-size:1.5rem}
+.sbar .sp small{display:block;color:var(--muted);font-size:.72rem;margin-top:-2px}
+.sbar .btn{flex:1;padding:15px}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%) translateY(20px);z-index:90;
+  background:#0d1d38;border:1px solid var(--line2);color:#fff;padding:14px 20px;border-radius:14px;font-weight:700;
+  box-shadow:0 18px 40px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.25s;display:flex;align-items:center;gap:10px}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.toast svg{width:20px;height:20px;stroke:#38d98a;fill:none;stroke-width:2.4}
+
+@media(max-width:920px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .gallery{position:static}
+  .navlinks{display:none}
+  .burger{display:grid}
+  .split{grid-template-columns:1fr;gap:24px}
+  .split.rev{direction:ltr}
+  .trio{grid-template-columns:1fr}
+  .trust-grid{grid-template-columns:1fr 1fr;gap:20px}
+  .news{grid-template-columns:1fr;padding:30px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .sbar{display:flex}
+  footer{padding-bottom:150px}
+  .mob-panel.open{display:block;position:fixed;inset:72px 0 0;z-index:55;background:var(--bg);padding:24px 20px;border-top:1px solid var(--line)}
+  .mob-panel.open a{display:block;font-size:1.3rem;font-weight:700;padding:16px 0;border-bottom:1px solid var(--line)}
+}
+@media(max-width:520px){
+  .thumbs{grid-template-columns:repeat(5,1fr);gap:7px}
+  .trust-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .ctr{grid-template-columns:1fr 70px 70px}
+  .showcase .ov{padding:28px}
+}
+</style>
+</head>
+<body>
+
+<!-- announcement -->
+<div class="annc"><div class="track" id="anncTrack">
+  <span>⚡ BUNDLE &amp; SAVE UP TO 15%</span><span>🏈 FREE WORLDWIDE SHIPPING</span><span>↩ 30-DAY RETURNS</span><span>🔥 NEW TEAM DROPS WEEKLY</span>
+  <span>⚡ BUNDLE &amp; SAVE UP TO 15%</span><span>🏈 FREE WORLDWIDE SHIPPING</span><span>↩ 30-DAY RETURNS</span><span>🔥 NEW TEAM DROPS WEEKLY</span>
+</div></div>
+
+<!-- header -->
+<header>
+  <div class="wrap nav">
+    <div class="nav-left">
+      <button class="burger" id="burger" aria-label="Menu">
+        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h18M4 13h18M4 19h18"/></svg>
+      </button>
+    </div>
+    <a class="brand" href="#top"><img src="images/logo.png" alt="Fan Nation"></a>
+    <div class="navcta">
+      <button class="icon-btn" aria-label="Search"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m20 20-4.5-4.5"/></svg></button>
+      <button class="icon-btn" aria-label="Cart"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M8.5 7a3.5 3.5 0 0 1 7 0"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mob-panel" id="mobPanel">
+  <a href="#features">Features</a><a href="#why">Why Fan Nation</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#buy">Shop Now</a>
+</div>
+
+<main id="top">
+<section class="pdp" id="buy">
+
+  <!-- full-bleed swipeable gallery -->
+  <div class="gal">
+    <div class="gal-slides" id="galSlides">
+      <div class="gslide"><img src="images/hero.jpg" alt="Fan Nation Game Day Mask — Dallas Cowboys"></div>
+      <div class="gslide"><img src="images/team-panthers.jpg" alt="Fan Nation Game Day Mask — Carolina Panthers" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-eagles.jpg" alt="Fan Nation Game Day Mask — Philadelphia Eagles" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-49ers.jpg" alt="Fan Nation Game Day Mask — San Francisco 49ers" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-bills.jpg" alt="Fan Nation Game Day Mask — Buffalo Bills" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-chiefs.jpg" alt="Fan Nation Game Day Mask — Kansas City Chiefs" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-giants.jpg" alt="Fan Nation Game Day Mask — New York Giants" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-ravens.jpg" alt="Fan Nation Game Day Mask — Baltimore Ravens" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-seahawks.jpg" alt="Fan Nation Game Day Mask — Seattle Seahawks" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-bengals.jpg" alt="Fan Nation Game Day Mask — Cincinnati Bengals" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-bears.jpg" alt="Fan Nation Game Day Mask — Chicago Bears" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-falcons.jpg" alt="Fan Nation Game Day Mask — Atlanta Falcons" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-vikings.jpg" alt="Fan Nation Game Day Mask — Minnesota Vikings" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-cardinals.jpg" alt="Fan Nation Game Day Mask — Arizona Cardinals" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-browns.jpg" alt="Fan Nation Game Day Mask — Cleveland Browns" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-broncos.jpg" alt="Fan Nation Game Day Mask — Denver Broncos" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-lions.jpg" alt="Fan Nation Game Day Mask — Detroit Lions" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-chargers.jpg" alt="Fan Nation Game Day Mask — Los Angeles Chargers" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-packers.jpg" alt="Fan Nation Game Day Mask — Green Bay Packers" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-texans.jpg" alt="Fan Nation Game Day Mask — Houston Texans" loading="lazy"></div>
+      <div class="gslide"><img src="images/team-colts.jpg" alt="Fan Nation Game Day Mask — Indianapolis Colts" loading="lazy"></div>
+    </div>
+    <div class="gal-badge"><i></i> <span id="badgeTeam">DALLAS COWBOYS</span></div>
+    <div class="gal-rate"><span class="s">★★★★★</span> 4.8</div>
+    <button class="gal-nav prev" id="galPrev" aria-label="Previous">‹</button>
+    <button class="gal-nav next" id="galNext" aria-label="Next">›</button>
+    <div class="gal-count" id="galCount">1 / 21</div>
+  </div>
+
+  <!-- buy box -->
+  <div class="wrap"><div class="buy">
+    <span class="eyebrow">Official Game Day Gear</span>
+    <h1 class="disp">Fan Nation <span class="accent">NFL Mask</span></h1>
+    <div class="rating-row"><span class="s">★★★★★</span> 4.8/5 · 2,100+ fans suited up</div>
+
+    <div class="price-row">
+      <span class="price" id="headPrice">$79.99</span>
+      <span class="save-chip">⚡ Launch price</span>
+    </div>
+    <div class="ship-line">Tax included. Free worldwide shipping on every order.</div>
+
+    <ul class="feat">
+      <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 21l-4.9 2.6.9-5.5-4-3.9 5.5-.8z"/></svg></span> Bold faceted design in your team's colors</li>
+      <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 7c4 0 4 10 8 10s4-10 8-10"/><path d="M4 12c4 0 4 8 8 8"/></svg></span> Long rope dreadlocks — approx. 50 cm (20 in)</li>
+      <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></svg></span> Wide eye openings for clear game-day vision</li>
+      <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span> Adult &amp; Kid sizes — fits over a cap</li>
+    </ul>
+
+    <label class="opt-label">Team</label>
+    <div class="select">
+      <select id="teamSel">
+        <option value="0">Dallas Cowboys</option>
+        <option value="1">Carolina Panthers</option>
+        <option value="2">Philadelphia Eagles</option>
+        <option value="3">San Francisco 49ers</option>
+        <option value="4">Buffalo Bills</option>
+        <option value="5">Kansas City Chiefs</option>
+        <option value="6">New York Giants</option>
+        <option value="7">Baltimore Ravens</option>
+        <option value="8">Seattle Seahawks</option>
+        <option value="9">Cincinnati Bengals</option>
+        <option value="10">Chicago Bears</option>
+        <option value="11">Atlanta Falcons</option>
+        <option value="12">Minnesota Vikings</option>
+        <option value="13">Arizona Cardinals</option>
+        <option value="14">Cleveland Browns</option>
+        <option value="15">Denver Broncos</option>
+        <option value="16">Detroit Lions</option>
+        <option value="17">Los Angeles Chargers</option>
+        <option value="18">Green Bay Packers</option>
+        <option value="19">Houston Texans</option>
+        <option value="20">Indianapolis Colts</option>
+      </select>
+    </div>
+
+    <label class="opt-label">Size</label>
+    <div class="sizes" id="sizes">
+      <button class="size on" data-size="Adult">Adult</button>
+      <button class="size" data-size="Kid">Kid</button>
+    </div>
+
+    <div class="bundle-head"><span class="ln"></span><b>🏈 Bundle &amp; Save</b><span class="ln"></span></div>
+    <div class="bundles" id="bundles">
+      <div class="bundle on" data-b="1" data-price="7999">
+        <div class="radio"></div>
+        <div><div class="bt">1 Mask</div><div class="bs">Single game-day setup</div></div>
+        <div class="right"><div class="bp">$79.99</div></div>
+      </div>
+      <div class="bundle" data-b="2" data-price="14398">
+        <span class="tag">SAVE 10%</span>
+        <div class="radio"></div>
+        <div><div class="bt">2 Masks</div><div class="bs">You save $16</div></div>
+        <div class="right"><div class="bp">$143.98</div><div class="bc">$159.98</div></div>
+      </div>
+      <div class="bundle" data-b="3" data-price="20397">
+        <span class="best">MOST POPULAR</span><span class="tag">SAVE 15%</span>
+        <div class="radio"></div>
+        <div><div class="bt">3 Masks</div><div class="bs">You save $36 · gear the whole crew</div></div>
+        <div class="right"><div class="bp">$203.97</div><div class="bc">$239.97</div></div>
+      </div>
+    </div>
+
+    <button class="btn btn-red addcart" id="addBtn">ADD TO CART · <span id="btnPrice">$79.99</span></button>
+
+    <div class="pays"><span>VISA</span><span>MASTERCARD</span><span>AMEX</span><span>DISCOVER</span><span>APPLE PAY</span><span>G PAY</span></div>
+    <div class="guar">
+      <span><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/></svg> Secure checkout</span>
+      <span><svg viewBox="0 0 24 24"><path d="M3 12h18M3 12l4-4M3 12l4 4"/></svg> 30-day returns</span>
+      <span><svg viewBox="0 0 24 24"><path d="M3 7h13v8H3zM16 10h4l1 3v2h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg> Free shipping</span>
+    </div>
+  </div>
+</div></section>
+
+<!-- lifestyle split -->
+<section class="band"><div class="wrap split">
+  <img src="images/life-giants.jpg" alt="Fan wearing Fan Nation mask at the bar">
+  <div>
+    <span class="eyebrow">Wear Your Team Loud</span>
+    <h2 class="disp">Nobody Will<br>Miss You In<br>The Stands.</h2>
+    <p>Every mask comes in your team's colors, with a bold faceted shell and long rope dreadlocks that move with every cheer. Walk into the bar, the tailgate, or the stadium and <b>own the room</b>.</p>
+    <p>Lightweight, breathable, and built to be worn all four quarters.</p>
+    <a href="#buy" class="btn btn-red" style="margin-top:8px">Pick Your Team</a>
+  </div>
+</div></section>
+
+<!-- feature trio -->
+<section class="band" id="features"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow" style="justify-content:center">The Details</span><h2 class="disp">Built Different</h2><p>Three things that turn heads before kickoff even starts.</p></div>
+  <div class="trio">
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-1-3 1-5-1s0-5-1-6-2 0-3-2z"/></svg></div><h3>Team Colors</h3><p>Designed in the exact colors of your franchise, so everyone knows who you're cheering for from across the lot.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 2v20M3 7l9 5 9-5"/></svg></div><h3>Bold Faceted Design</h3><p>A sharp, low-poly shell that photographs insane under stadium lights. This isn't a cheap costume mask.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2c3 0 5 2 5 6 0 2-1 3-1 5 0 3 2 4 2 6H6c0-2 2-3 2-6 0-2-1-3-1-5 0-4 2-6 5-6z"/></svg></div><h3>Built for Game Day</h3><p>Made for the stadium, the tailgate, and every watch party in between. Wide eye openings keep the field in view.</p></div>
+  </div>
+</div></section>
+
+<!-- lifestyle showcase -->
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="showcase">
+    <img src="images/life-49ers.jpg" alt="Fans at the stadium wearing Fan Nation masks">
+    <div class="ov">
+      <span class="eyebrow">Game Day Ready</span>
+      <h2 class="disp">Made For The Stadium, The Tailgate, And Everything In Between.</h2>
+      <p>Grab one for you and one for your ride-or-die. The crew that masks up together gets on the jumbotron together.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- why fanfury -->
+<section class="band" id="why"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow" style="justify-content:center">The Difference</span><h2 class="disp">Why Fan Nation?</h2><p>Generic foam masks can't hang. Here's how we stack up.</p></div>
+  <div class="compare-tbl">
+    <div class="ctr head"><div class="lab">&nbsp;</div><div class="c ff">Fan Nation</div><div class="c ot">Others</div></div>
+    <div class="ctr"><div class="lab">Rope dreadlocks in team colors</div><div class="c ff"><svg viewBox="0 0 24 24"><path d="M5 13l4 4 10-11"/></svg></div><div class="c ot"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></div></div>
+    <div class="ctr"><div class="lab">Bold faceted 3D shell</div><div class="c ff"><svg viewBox="0 0 24 24"><path d="M5 13l4 4 10-11"/></svg></div><div class="c ot"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></div></div>
+    <div class="ctr"><div class="lab">Adult &amp; kid sizing</div><div class="c ff"><svg viewBox="0 0 24 24"><path d="M5 13l4 4 10-11"/></svg></div><div class="c ot"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></div></div>
+    <div class="ctr"><div class="lab">Made for all-day game wear</div><div class="c ff"><svg viewBox="0 0 24 24"><path d="M5 13l4 4 10-11"/></svg></div><div class="c ot"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></div></div>
+    <div class="ctr"><div class="lab">Free worldwide shipping</div><div class="c ff"><svg viewBox="0 0 24 24"><path d="M5 13l4 4 10-11"/></svg></div><div class="c ot"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></div></div>
+  </div>
+</div></section>
+
+<!-- reviews -->
+<section class="band" id="reviews"><div class="wrap" style="text-align:center">
+  <div class="rev-pill"><span class="s">★★★★★</span> 4.8/5 · 2,100+ reviews</div>
+  <div class="sec-head" style="margin-bottom:28px"><h2 class="disp">Fans Are Obsessed</h2></div>
+  <div class="rev-track">
+    <div class="rev-card">
+      <div class="s">★★★★★</div>
+      <div class="who">Marcus T. <span class="vb"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.1 14.2-3.6-3.6 1.4-1.4 2.2 2.2 4.8-4.8 1.4 1.4z"/></svg>Verified Buyer</span></div>
+      <div class="rt">Loudest guy in the section</div>
+      <div class="rx">Wore it to the home opener and at least five people asked where I got it. The ropes are heavier than I expected — feels legit, not a cheap costume.</div>
+    </div>
+    <div class="rev-card">
+      <div class="s">★★★★★</div>
+      <div class="who">Jessica R. <span class="vb"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.1 14.2-3.6-3.6 1.4-1.4 2.2 2.2 4.8-4.8 1.4 1.4z"/></svg>Verified Buyer</span></div>
+      <div class="rt">Perfect gift for my husband</div>
+      <div class="rx">Got it for his birthday in our team's colors and he's worn it to every watch party since. Fits right over his cap, no problem.</div>
+    </div>
+    <div class="rev-card">
+      <div class="s">★★★★★</div>
+      <div class="who">DeShawn W. <span class="vb"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.1 14.2-3.6-3.6 1.4-1.4 2.2 2.2 4.8-4.8 1.4 1.4z"/></svg>Verified Buyer</span></div>
+      <div class="rt">Tailgate MVP</div>
+      <div class="rx">The faceted design looks unreal under the lights and the eye openings are big enough to actually see the field. Easily worth it.</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- faq -->
+<section class="band" id="faq"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow" style="justify-content:center">FAQ</span><h2 class="disp">Frequently Asked Questions</h2></div>
+  <div class="faq" id="faqList">
+    <div class="q"><button>How long does delivery take?<span class="mk">+</span></button><div class="a"><p>Orders ship within 24–48 hours. Standard delivery runs about 7–12 business days with free worldwide shipping, and you'll get a tracking link the moment it leaves our facility.</p></div></div>
+    <div class="q"><button>How can I track my order?<span class="mk">+</span></button><div class="a"><p>As soon as your mask ships we email you a tracking link so you can follow it door to door.</p></div></div>
+    <div class="q"><button>Which sizes are available?<span class="mk">+</span></button><div class="a"><p>Two sizes — Adult and Kid. The faceted shell is adjustable and the rope dreads are about 50 cm (20 in). Most adults and teens fit the Adult size, and it slips right over a cap.</p></div></div>
+    <div class="q"><button>Which teams are available?<span class="mk">+</span></button><div class="a"><p>We make masks in the colors of every major team. Pick yours from the Team menu above — and we drop new teams every season.</p></div></div>
+    <div class="q"><button>Can I return my mask?<span class="mk">+</span></button><div class="a"><p>Absolutely. You've got 30 days for a return or exchange — just reach out and we'll sort it fast.</p></div></div>
+  </div>
+</div></section>
+
+<!-- final cta -->
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="finalcta">
+    <span class="eyebrow" style="justify-content:center">Last Call</span>
+    <h2 class="disp">Suit Up For<br>Game Day.</h2>
+    <p>Bold design, long rope dreadlocks, and your team's colors. Nobody blends in wearing Fan Nation.</p>
+    <a href="#buy" class="btn btn-red" style="font-size:1.15rem;padding:18px 40px">Shop The Mask — $79.99</a>
+  </div>
+</div></section>
+
+<!-- newsletter -->
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="news">
+    <div><h3 class="disp" style="font-size:1.9rem">Join The Fan Nation Crew</h3><p>Be the first to hear about new team drops and game-day deals.</p></div>
+    <form onsubmit="return false">
+      <input type="email" placeholder="Enter your email" aria-label="Email">
+      <button class="btn btn-red" type="submit">Join</button>
+    </form>
+  </div>
+</div></section>
+
+</main>
+
+<!-- footer -->
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand"><img src="images/logo.png" alt="Fan Nation Masks"><b class="disp" style="font-size:1.3rem">FAN NATION</b></div>
+      <p style="max-width:340px">Game day masks for fans who refuse to blend in. Bold designs, long rope dreadlocks, and your team's colors.</p>
+    </div>
+    <div><h4>Shop</h4><a href="#buy">Game Day Mask</a><a href="#buy">Bundles</a><a href="#features">Features</a><a href="#reviews">Reviews</a></div>
+    <div><h4>Help</h4><a href="#faq">FAQ</a><a href="#faq">Shipping</a><a href="#faq">Returns</a><a href="#top">Contact</a></div>
+  </div>
+  <div class="foot-bottom"><span>© <span id="yr"></span> Fan Nation. All rights reserved.</span><span>Secure checkout · Free worldwide shipping</span></div>
+</div></footer>
+
+<!-- sticky mobile buy bar -->
+<div class="sbar">
+  <div class="sp"><b id="sbarPrice">$79.99</b><small id="sbarLabel">1 Mask · Adult</small></div>
+  <button class="btn btn-red" id="sbarBtn">ADD TO CART</button>
+</div>
+
+<div class="toast" id="toast"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg><span id="toastMsg">Added to cart</span></div>
+
+<script>
+const TEAMS=[
+  {name:'Dallas Cowboys',accent:'#aeb7c2'},
+  {name:'Carolina Panthers',accent:'#0a9edc'},
+  {name:'Philadelphia Eagles',accent:'#1aa06f'},
+  {name:'San Francisco 49ers',accent:'#c9a24a'},
+  {name:'Buffalo Bills',accent:'#3b74ff'},
+  {name:'Kansas City Chiefs',accent:'#e31837'},
+  {name:'New York Giants',accent:'#3a5fc0'},
+  {name:'Baltimore Ravens',accent:'#8a5cc9'},
+  {name:'Seattle Seahawks',accent:'#69be28'},
+  {name:'Cincinnati Bengals',accent:'#fb4f14'},
+  {name:'Chicago Bears',accent:'#e8622c'},
+  {name:'Atlanta Falcons',accent:'#e0394f'},
+  {name:'Minnesota Vikings',accent:'#9b7bd4'},
+  {name:'Arizona Cardinals',accent:'#e03a53'},
+  {name:'Cleveland Browns',accent:'#ff6a1a'},
+  {name:'Denver Broncos',accent:'#fb6a2e'},
+  {name:'Detroit Lions',accent:'#4aa8e0'},
+  {name:'Los Angeles Chargers',accent:'#ffc20e'},
+  {name:'Green Bay Packers',accent:'#ffb612'},
+  {name:'Houston Texans',accent:'#e0394f'},
+  {name:'Indianapolis Colts',accent:'#4a7fe0'}
+];
+const $=s=>document.querySelector(s);
+let state={team:0,size:'Adult',bundle:1,price:7999};
+
+const badgeTeam=$('#badgeTeam'), teamSel=$('#teamSel');
+const galSlides=$('#galSlides'), gslides=[...galSlides.children];
+const galCount=$('#galCount');
+const galStep=()=>gslides.length>1?(gslides[1].offsetLeft-gslides[0].offsetLeft):galSlides.clientWidth;
+const galIdx=()=>Math.round(galSlides.scrollLeft/galStep());
+function applyTeam(i){
+  if(i===state.team)return; state.team=i; const t=TEAMS[i];
+  badgeTeam.textContent=t.name.toUpperCase();
+  document.documentElement.style.setProperty('--team',t.accent);
+  galCount.textContent=(i+1)+' / '+gslides.length;
+  teamSel.value=i;
+}
+function goTeam(i){
+  i=Math.max(0,Math.min(gslides.length-1,i));
+  galSlides.scrollTo({left:i*galStep(),behavior:'smooth'}); applyTeam(i);
+}
+$('#galPrev').addEventListener('click',()=>goTeam(galIdx()-1));
+$('#galNext').addEventListener('click',()=>goTeam(galIdx()+1));
+teamSel.addEventListener('change',()=>goTeam(+teamSel.value));
+let _gs; galSlides.addEventListener('scroll',()=>{clearTimeout(_gs);_gs=setTimeout(()=>applyTeam(galIdx()),60);},{passive:true});
+
+// size
+document.querySelectorAll('.size').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.size').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); state.size=b.dataset.size; sync();
+}));
+
+// bundles
+const money=c=>'$'+(c/100).toFixed(2);
+document.querySelectorAll('.bundle').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.bundle').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); state.bundle=+b.dataset.b; state.price=+b.dataset.price; sync();
+}));
+function sync(){
+  $('#btnPrice').textContent=money(state.price);
+  $('#sbarPrice').textContent=money(state.price);
+  $('#sbarLabel').textContent=state.bundle+' Mask'+(state.bundle>1?'s':'')+' · '+state.size;
+}
+
+// add to cart -> checkout
+function addToCart(){
+  try{localStorage.setItem('ff_cart',JSON.stringify({team:TEAMS[state.team].name,size:state.size,bundle:state.bundle}));}catch(e){}
+  location.href='checkout.html';
+}
+$('#addBtn').addEventListener('click',addToCart);
+$('#sbarBtn').addEventListener('click',addToCart);
+
+// faq
+document.querySelectorAll('#faqList .q button').forEach(btn=>btn.addEventListener('click',()=>{
+  const q=btn.parentElement, a=q.querySelector('.a'), open=q.classList.contains('open');
+  document.querySelectorAll('#faqList .q').forEach(x=>{x.classList.remove('open');x.querySelector('.a').style.maxHeight=null;});
+  if(!open){q.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';}
+}));
+
+// mobile menu
+$('#burger').addEventListener('click',()=>$('#mobPanel').classList.toggle('open'));
+document.querySelectorAll('#mobPanel a').forEach(a=>a.addEventListener('click',()=>$('#mobPanel').classList.remove('open')));
+
+$('#yr').textContent=new Date().getFullYear();
+sync();
+</script>
+</body>
+</html>
