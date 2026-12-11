@@ -64,7 +64,7 @@
     try{
       await loadSquare(cfg.env);
       payments=window.Square.payments(cfg.applicationId,cfg.locationId);
-      cardInput=await payments.card({style:{input:{color:'#ffffff',fontSize:'16px'},'.input-container':{borderColor:'rgba(255,255,255,.16)',borderRadius:'10px'},'.input-container.is-focus':{borderColor:'#ff2b3a'}}});
+      cardInput=await payments.card({style:{input:{color:'#15231a',fontSize:'16px',placeholderColor:'#8a96a6'},'.input-container':{borderColor:'#cfd8e6',borderRadius:'10px'},'.input-container.is-focus':{borderColor:'#ff2b3a'}}});
       await cardInput.attach('#card');
     }catch(e){
       showMsg('Could not load the secure card form. Please refresh and try again.');
